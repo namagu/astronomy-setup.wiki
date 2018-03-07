@@ -6,6 +6,6 @@ Here is its README: <http://astrometry.net/doc/readme.html#mac-os-x-using-homebr
 
 * Download a ton of FITS images:
   ```
-     # recursive, doesn't import parents, doesn't save to hostname folder, doesn't download index.html
-     wget -r -np -nH -R index.html http://data.astrometry.net/4200/ 
+     # recursive, doesn't import parents, doesn't overwrite existing, doesn't save to hostname folder, doesn't download index.html
+     wget -r -np -nH -N -R index.html http://data.astrometry.net/4200/ 
   ```
