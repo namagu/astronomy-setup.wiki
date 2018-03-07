@@ -54,5 +54,4 @@ Leave the tiny universe
 source deactivate myenv
 ```
 
-
-The others require installing from source. This means you have to download the tarball (a very compressed ball of files) from the package's website (or a mirror site, if it's big or traffic to the home site is high), and then install it on your own computer. 
+The other packages [[require installing from source|Source-packages]]. This means you have to download the tarball (a very compressed ball of files) from the package's website (or a mirror site, if it's big or traffic to the home site is high), and then install it on your own computer. 
