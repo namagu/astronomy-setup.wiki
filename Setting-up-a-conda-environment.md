@@ -2,7 +2,7 @@
 
 Apparently, an environment is a little Python universe where you hand-pick the packages and versions of every Python package included. 
 
-I used `https://conda.io/docs/user-guide/tasks/manage-environments.html` as a guide.
+I used <https://conda.io/docs/user-guide/tasks/manage-environments.html> as a guide.
 
 ## How to make an environment
 
