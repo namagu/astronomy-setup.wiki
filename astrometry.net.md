@@ -24,9 +24,15 @@ Here is its README: <http://astrometry.net/doc/readme.html#mac-os-x-using-homebr
   export PATH="/usr/local/astrometry.net/bin:$PATH"
   ```
 
-* Follow the instructions in the README above to make astrometry.net. 
-
 * In `/usr/local/astrometry/etc/astrometry.cfg`, add path to the index FITS images:
   ```
    add_path /Users/nmg/tess/qlp/tessninja/astrometry.net-0.73/4200
+  ```
+
+* Follow the instructions in the README above to make astrometry.net. 
+  ```
+  make 
+  make py
+  make extra
+  sudo make install
   ```
