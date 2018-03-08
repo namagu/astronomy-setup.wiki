@@ -13,10 +13,15 @@ Here is its README: <http://astrometry.net/doc/readme.html#mac-os-x-using-homebr
      wget -r -np -nH -N -R index.html http://data.astrometry.net/4200/index-421?.fits 
   ```
 
-* Make sure you have all the necessary dependencies. I had to `brew install`/source install gcc, pkg-config, swig, PCRE, and cairo. I also had to add the following to my `~/.bash_profile`:
-```
-export PATH="/usr/local/opt/bzip2/bin:$PATH"
-export PATH="/usr/local/astrometry.net/bin:$PATH"
-```
+* Make sure you have all the necessary dependencies. I had to `brew install`/source install gcc, pkg-config, swig, PCRE, and cairo. My `brew` is weird and puts everything in `/usr/local/Cellar`, so I had to tell it to put things in `/usr/local/bin` instead:
+  ```
+   ln -s /usr/local/Cellar/gcc/7.3.0/bin/gcc-7 /usr/local/bin/gcc
+  ```
+
+* I also had to add the following to my `~/.bash_profile`:
+  ```
+  export PATH="/usr/local/opt/bzip2/bin:$PATH"
+  export PATH="/usr/local/astrometry.net/bin:$PATH"
+  ```
 
 * Follow the instructions in the README above to make astrometry.net. 
