@@ -25,3 +25,8 @@ Here is its README: <http://astrometry.net/doc/readme.html#mac-os-x-using-homebr
   ```
 
 * Follow the instructions in the README above to make astrometry.net. 
+
+* In `/usr/local/astrometry/etc/astrometry.cfg`, add path to the index FITS images:
+  ```
+   add_path /Users/nmg/tess/qlp/tessninja/astrometry.net-0.73/4200
+  ```
